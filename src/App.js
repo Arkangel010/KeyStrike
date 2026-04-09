@@ -1,23 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+import "./output.css";
+import Body from "./Pages/Body";
+import Header from "./Pages/Header";
+import Footer from "./Pages/Footer";
+import SectionData from "./context/SectionData";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="bg-[#EDEDF0] h-screen w-screen flex flex-col">
+      <SectionData>
+      <Header />
+      <div className="w-full flex-l h-full overflow-y-auto flex flex-col justify-between">
+        
+          <Body />
+          <Footer />{" "}
+      </div>
+        </SectionData>
+
     </div>
   );
 }
