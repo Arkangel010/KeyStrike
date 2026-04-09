@@ -16,7 +16,7 @@ const GamePage = () => {
         <div className="flex flex-row justify-between gap-3 items-center">
           <ScoreCard />
 
-          <div className="hidden md:flex gap-3 items-center">
+          <div className="hidden md:flex gap-3 items-center md:flex-row">
             <div className="select-none active:text-[40px] active:border-[#FFFFFF] active:border-8 h-30 w-30 rounded-[80px] bg-amber-400 flex items-center justify-center font-inter text-[50px]">
               ▲
             </div>
